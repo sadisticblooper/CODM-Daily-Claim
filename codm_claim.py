@@ -66,7 +66,12 @@ def _validate_once(player_id, country, region):
         "userId": player_id,
         "zoneId": "",
     }
-    return http_json(url, payload, headers={"Accept-Language": ""})
+    headers = {
+        "Accept-Language": "",
+        "Origin": "https://store.callofdutymobile.com",
+        "Referer": "https://store.callofdutymobile.com/",
+    }
+    return http_json(url, payload, headers=headers)
 
 
 def validate(player_id, country, region, _seen=None):
