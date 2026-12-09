@@ -11,6 +11,7 @@ UA = ("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36")
 
 LEAP = "https://shopapi.codashop.com"
+STORE_ORIGIN = "https://store.callofdutymobile.com"
 WHITELABEL_ID = 1          
 VOUCHER_TYPE = "CALL_OF_DUTY_MOBILE_WL"
 DAILY_REFRESH_RATE = 86400   
@@ -66,7 +67,13 @@ def _validate_once(player_id, country, region):
         "userId": player_id,
         "zoneId": "",
     }
-    return http_json(url, payload, headers={"Accept-Language": ""})
+    return http_json(url, payload, headers={
+        "Accept-Language": "",
+        # the store edge now rejects validation requests that don't look like
+        # they came from the storefront (403 Forbidden without these)
+        "Origin": STORE_ORIGIN,
+        "Referer": STORE_ORIGIN + "/",
+    })
 
 
 def validate(player_id, country, region, _seen=None):
