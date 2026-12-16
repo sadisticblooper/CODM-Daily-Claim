@@ -2,6 +2,12 @@
 
 Auto-claims the free DAILY GIFT (Legendary Secret Cache) from the official Call of Duty: Mobile web store, every day, with no manual work. Runs in GitHub Actions, so it works even when your PC or phone is off.
 
+## Daily reward
+
+![CODM in-game mailbox showing the 2026 S11 Daily Gift, an Epic Secret Cache sent by SYSTEM](assets/daily-reward.jpg)
+
+*The daily reward appears as an in-game mail from SYSTEM.*
+
 ## What it does
 
 The store gives every account one free "DAILY GIFT" per day. You can claim it manually at store.callofdutymobile.com, but that means opening the site, entering your Player ID and clicking CLAIM GIFT every single day. This repo does exactly what the site's own button does, on a schedule, so the gift is claimed automatically before you even wake up.
