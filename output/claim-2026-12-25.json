@@ -1,0 +1,55 @@
+{
+  "player_id": "7416595125730213889",
+  "region": "auto",
+  "country_guess": "IN",
+  "profile": {
+    "username": "Epstien_team",
+    "shortId": "953LEM",
+    "picUrl": "https://lh3.googleusercontent.com/a/ACg8ocKnxfKH0jWWYC7LKWEtNrGkmM-ko5nYMdIxi85A5SLIFbgFDw=s96-c",
+    "levelImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_playerlevel.png",
+    "rank": "Master I",
+    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_5_rating_1.png"
+  },
+  "resolved": {
+    "region": "sa",
+    "country": "IN"
+  },
+  "country": "IN",
+  "freebies": [
+    {
+      "skuId": "com.activision.callofduty.shooter.tier_1b_0_0",
+      "name": "DAILY GIFT",
+      "status": "ACTIVE",
+      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "remaining": 1,
+      "limit": 1,
+      "refreshRate": 86400.0,
+      "refreshAtUnix": 1798243200
+    },
+    {
+      "skuId": "com.activision.callofduty.webstore2_a_0_0",
+      "name": "FREE BACKPACK + CHARM",
+      "status": "ACTIVE",
+      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "remaining": 1,
+      "limit": 1,
+      "refreshRate": 8640000000.0,
+      "refreshAtUnix": 10437552000
+    }
+  ],
+  "ok": true,
+  "claims": [
+    {
+      "skuId": "com.activision.callofduty.shooter.tier_1b_0_0",
+      "name": "DAILY GIFT",
+      "ok": true,
+      "result_code": 0,
+      "result": "SUCCESS",
+      "response": {
+        "RESULT_CODE": 0,
+        "errorCode": "",
+        "errorMsg": ""
+      }
+    }
+  ]
+}
